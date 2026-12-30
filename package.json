@@ -1,0 +1,13 @@
+{
+  "name": "wax-contract-testing-patterns",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Educational WAX/Antelope C++ smart-contract testing patterns",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
