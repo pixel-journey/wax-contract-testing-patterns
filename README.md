@@ -14,6 +14,8 @@ An educational reference showing how to structure WAX / Antelope C++17 contracts
 3. **Layer 3 — Deterministic CDT Compilation & ABI Generation (`reusable-ci-v1.1.0`)**:
    - Compiles `contracts/src/wax_testing_patterns.cpp` twice inside `waxteam/cdt:v5.0.3wax02-v4.1.0` and fails if WASM or ABI bytes differ.
 
+A duration of `0` pays `0`, not the total. A vest of `10` over `3` seconds pays `3`, then `6`, then `10`. The last second adds `4`. [DURATION-ZERO.md](DURATION-ZERO.md).
+
 ## Running Tests & Compilation
 
 ```bash
